@@ -317,7 +317,6 @@
   .animate-energy-line {
     animation: energy-line 0.5s ease-out;
   }
-<<<<<<< HEAD
   
   .matrix-button-hover-effect {
     transform: scale(1.05);
@@ -367,8 +366,6 @@
   .animate-quantum-glow-intense {
     animation: quantum-glow-intense 2s ease-in-out infinite;
   }
-=======
->>>>>>> b524bc2321dc0d664e67add20e93ab5dc279fa5d
 }
 
 /* Animations optimisées pour les performances */
@@ -390,7 +387,6 @@
     transform: translate(0) skew(0deg);
     filter: hue-rotate(0deg) brightness(1);
   }
-<<<<<<< HEAD
   5% {
     transform: translate(-3px, 2px) skew(2deg);
     filter: hue-rotate(45deg) brightness(1.5);
@@ -467,24 +463,6 @@
     transform: translate(-1px, 4px) skew(2deg);
     filter: hue-rotate(135deg) brightness(1.3);
   }
-=======
-  20% {
-    transform: translate(-2px, 1px) skew(1deg);
-    filter: hue-rotate(90deg) brightness(1.3);
-  }
-  40% {
-    transform: translate(2px, -1px) skew(-1deg);
-    filter: hue-rotate(180deg) brightness(0.8);
-  }
-  60% {
-    transform: translate(-1px, 2px) skew(2deg);
-    filter: hue-rotate(270deg) brightness(1.2);
-  }
-  80% {
-    transform: translate(1px, -1px) skew(-2deg);
-    filter: hue-rotate(360deg) brightness(0.9);
-  }
->>>>>>> b524bc2321dc0d664e67add20e93ab5dc279fa5d
   100% {
     transform: translate(0) skew(0deg);
     filter: hue-rotate(0deg) brightness(1);
@@ -638,7 +616,6 @@
   }
 }
 
-<<<<<<< HEAD
 @keyframes matrix-button-disappear {
   0% {
     opacity: 1;
@@ -763,8 +740,6 @@
   }
 }
 
-=======
->>>>>>> b524bc2321dc0d664e67add20e93ab5dc279fa5d
 @keyframes matrix-glow-smooth {
   0%, 100% {
     filter: 

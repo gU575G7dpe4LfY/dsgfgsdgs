@@ -47,17 +47,10 @@ export const EntryScreen: React.FC<EntryScreenProps> = ({ onEnter }) => {
 
   const handleClick = () => {
     setIsClicked(true);
-<<<<<<< HEAD
     // Disparition immédiate du bouton puis transition Matrix
     setTimeout(() => {
       onEnter();
     }, 600);
-=======
-    // Animation de transition Matrix avant d'entrer
-    setTimeout(() => {
-      onEnter();
-    }, 800);
->>>>>>> b524bc2321dc0d664e67add20e93ab5dc279fa5d
   };
 
   return (
@@ -100,7 +93,6 @@ export const EntryScreen: React.FC<EntryScreenProps> = ({ onEnter }) => {
           onMouseLeave={() => setIsHovered(false)}
           disabled={isClicked}
           className={`
-<<<<<<< HEAD
             relative group px-16 py-8
             bg-transparent
             text-green-400 font-mono font-bold text-2xl tracking-[0.4em]
@@ -180,56 +172,11 @@ export const EntryScreen: React.FC<EntryScreenProps> = ({ onEnter }) => {
           <span className={`
             relative z-10 transition-all duration-500
             ${isHovered ? 'text-white matrix-text-hover-glow' : 'text-green-400 matrix-text-glow'}
-=======
-            relative group px-10 py-4
-            bg-black border-2 border-green-400/50
-            text-green-400 font-mono font-bold text-xl tracking-[0.3em]
-            transition-all duration-300 ease-out
-            hover:border-green-400 hover:text-white
-            hover:shadow-2xl hover:shadow-green-400/50
-            active:scale-95
-            ${isClicked ? 'animate-matrix-button-exit scale-110' : ''}
-            ${isHovered ? 'bg-green-400/5 scale-105 matrix-glow-button' : 'scale-100'}
-            ${glitchActive ? 'matrix-glitch-button' : ''}
-          `}
-          style={{
-            clipPath: 'polygon(12px 0%, 100% 0%, calc(100% - 12px) 100%, 0% 100%)',
-            filter: isHovered 
-              ? 'drop-shadow(0 0 20px rgba(0,255,65,0.8)) drop-shadow(0 0 40px rgba(0,255,65,0.4))' 
-              : 'drop-shadow(0 0 10px rgba(0,255,65,0.4))'
-          }}
-        >
-          {/* Effet de scan interne animé */}
-          <div className={`
-            absolute inset-0 bg-gradient-to-r from-transparent via-green-400/20 to-transparent
-            transform -skew-x-12 transition-transform duration-700
-            ${isHovered ? 'translate-x-full animate-scan-sweep' : '-translate-x-full'}
-          `} />
-          
-          {/* Coins lumineux avec animation */}
-          <div className="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-green-400/80 
-                         transition-all duration-300 group-hover:border-green-400 animate-corner-pulse" />
-          <div className="absolute top-0 right-0 w-3 h-3 border-t-2 border-r-2 border-green-400/80
-                         transition-all duration-300 group-hover:border-green-400 animate-corner-pulse"
-               style={{ animationDelay: '0.1s' }} />
-          <div className="absolute bottom-0 left-0 w-3 h-3 border-b-2 border-l-2 border-green-400/80
-                         transition-all duration-300 group-hover:border-green-400 animate-corner-pulse"
-               style={{ animationDelay: '0.2s' }} />
-          <div className="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-green-400/80
-                         transition-all duration-300 group-hover:border-green-400 animate-corner-pulse"
-               style={{ animationDelay: '0.3s' }} />
-          
-          {/* Texte avec effet de glow Matrix */}
-          <span className={`
-            relative z-10 transition-all duration-300
-            ${isHovered ? 'matrix-text-glow' : ''}
->>>>>>> b524bc2321dc0d664e67add20e93ab5dc279fa5d
             ${glitchActive ? 'animate-text-glitch' : ''}
           `}>
             ENTRER
           </span>
           
-<<<<<<< HEAD
           {/* Effet de scan Matrix amélioré */}
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
             <div className={`absolute w-full h-px bg-gradient-to-r from-transparent to-transparent transform -translate-y-full
@@ -284,39 +231,6 @@ export const EntryScreen: React.FC<EntryScreenProps> = ({ onEnter }) => {
             w-60 h-30 blur-2xl pointer-events-none transition-all duration-500
             ${isHovered ? 'bg-white/30 scale-125 opacity-100 animate-pulse-fast' : 'bg-green-400/20 scale-100 opacity-60 animate-pulse-elegant'}
           `} />
-=======
-          {/* Particules Matrix au hover */}
-          {isHovered && matrixRain.map((char, i) => (
-            <div
-              key={i}
-              className="absolute text-green-400/60 font-mono text-xs animate-particle-float pointer-events-none"
-              style={{
-                left: `${Math.random() * 100}%`,
-                top: `${Math.random() * 100}%`,
-                animationDelay: `${i * 0.1}s`
-              }}
-            >
-              {char}
-            </div>
-          ))}
-          
-          {/* Aura du bouton avec pulsation */}
-          <div className={`
-            absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2
-            w-40 h-20 bg-green-400/5 rounded-full blur-xl
-            transition-all duration-300 pointer-events-none
-            ${isHovered ? 'scale-150 opacity-100 animate-aura-pulse' : 'scale-100 opacity-30'}
-          `} />
-          
-          {/* Lignes d'énergie latérales */}
-          {isHovered && (
-            <>
-              <div className="absolute left-0 top-1/2 w-8 h-0.5 bg-green-400/60 transform -translate-x-full -translate-y-1/2 animate-energy-line" />
-              <div className="absolute right-0 top-1/2 w-8 h-0.5 bg-green-400/60 transform translate-x-full -translate-y-1/2 animate-energy-line" 
-                   style={{ animationDelay: '0.2s' }} />
-            </>
-          )}
->>>>>>> b524bc2321dc0d664e67add20e93ab5dc279fa5d
         </button>
       </div>
     </div>
